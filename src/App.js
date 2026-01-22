@@ -7,7 +7,7 @@ function App() {
   const [error, setError] = useState(null);
   const [weather, setWeather] = useState(null);
 
-  const API_KEY = '4d159ea39b99ac9556550ff17d20a7ec'
+  const API_KEY = 'your open weather api key'
 
   const fetchWeather = async (cityName) => {
     setLoading(true);
